@@ -1,0 +1,94 @@
+{
+  "docs": [
+    {
+      "author_name": [
+        "Aurélien Géron"
+      ],
+      "first_publish_year": 2019,
+      "title": "Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow"
+    },
+    {
+      "author_name": [
+        "Kevin P. Murphy",
+        "Kevin P. Murphy"
+      ],
+      "first_publish_year": 2012,
+      "title": "Machine learning"
+    },
+    {
+      "author_name": [
+        "Anil Ananthaswamy"
+      ],
+      "first_publish_year": 2024,
+      "title": "Why Machines Learn"
+    },
+    {
+      "author_name": [
+        "Ethem Alpaydin"
+      ],
+      "first_publish_year": 2016,
+      "title": "Machine learning"
+    },
+    {
+      "author_name": [
+        "Ethem Alpaydin"
+      ],
+      "first_publish_year": 2004,
+      "title": "Introduction to machine learning"
+    },
+    {
+      "author_name": [
+        "Andreas C. Mueller",
+        "Sarah Guido"
+      ],
+      "first_publish_year": 2016,
+      "title": "Introduction to Machine Learning with Python"
+    },
+    {
+      "author_name": [
+        "Ali Aminian",
+        "Alex Xu"
+      ],
+      "first_publish_year": 2023,
+      "title": "Machine Learning System Design Interview"
+    },
+    {
+      "author_name": [
+        "Mg Martin"
+      ],
+      "first_publish_year": 2019,
+      "title": "Machine Learning"
+    },
+    {
+      "author_name": [
+        "Tom M. Mitchell"
+      ],
+      "first_publish_year": 1997,
+      "title": "Machine Learning"
+    },
+    {
+      "author_name": [
+        "Machine Learning"
+      ],
+      "first_publish_year": 1995,
+      "title": "Machine Learning Proceedings 1995"
+    },
+    {
+      "author_name": [
+        "Marc Peter Deisenroth",
+        "A. Aldo Faisal",
+        "Cheng Soon Ong"
+      ],
+      "first_publish_year": 2019,
+      "title": "Mathematics for Machine Learning"
+    },
+    {
+      "author_name": [
+        "John Paul Mueller",
+        "Luca Massaron"
+      ],
+      "first_publish_year": 2016,
+      "title": "Machine Learning For Dummies"
+    }
+  ]
+}
