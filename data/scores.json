@@ -1,0 +1,18 @@
+{
+  "subject": "Data Structures - Mid Term",
+  "max_score": 100,
+  "students": [
+    {"name": "Aarav", "score": 78},
+    {"name": "Diya", "score": 91},
+    {"name": "Kabir", "score": 64},
+    {"name": "Ananya", "score": 85},
+    {"name": "Rohan", "score": 52},
+    {"name": "Ishita", "score": 88},
+    {"name": "Vihaan", "score": 73},
+    {"name": "Meera", "score": 95},
+    {"name": "Arjun", "score": 69},
+    {"name": "Saanvi", "score": 81},
+    {"name": "Nikhil", "score": "absent"},
+    {"name": "Tara", "score": 58}
+  ]
+}
