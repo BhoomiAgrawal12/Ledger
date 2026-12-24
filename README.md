@@ -1,9 +1,5 @@
 # Ledger
 
-AccuKnox assignment - problem statement 1
-
-Bhoomi Agrawal
-
 Three small Python tasks that share one SQLite layer and one API client:
 
 1. **Books**: fetch books from a REST API, store them in SQLite, print them.
