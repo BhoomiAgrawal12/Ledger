@@ -13,7 +13,7 @@ class UserRepository(Repository):
     columns = ("name", "email")
     schema = """
         CREATE TABLE IF NOT EXISTS users (
-            id         INTEGER PRIMARY KEY AUTOINCREMENT,
+            id         INTEGER PRIMARY KEY,
             name       TEXT NOT NULL,
             email      TEXT NOT NULL UNIQUE COLLATE NOCASE,
             created_at TEXT DEFAULT CURRENT_TIMESTAMP
