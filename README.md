@@ -10,8 +10,6 @@ Three small Python tasks that share one SQLite layer and one API client:
 2. **Scores**: fetch student scores from an API, compute the average, draw a bar chart.
 3. **Users**: read users from a CSV file and insert them into SQLite.
 
-Answers to assignments 2 and 3 are in [docs/answers.md](docs/answers.md).
-
 ## Setup
 
 ```bash
